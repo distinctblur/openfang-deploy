@@ -1,0 +1,19 @@
+# Secrets — never commit
+.env
+.env.*
+
+# OpenFang cloned source (upstream repo, not our code)
+openfang/
+
+# macOS
+.DS_Store
+
+# Rust build artifacts (if building locally)
+target/
+
+# IDE
+.vscode/
+.idea/
+
+# Fly.io local state
+.fly/
